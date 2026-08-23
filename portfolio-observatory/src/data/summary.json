@@ -1,0 +1,64 @@
+{
+  "totalProjects": 101,
+  "totalPortfolios": 8,
+  "domains": 16,
+  "technologies": 16,
+  "mediums": 9,
+  "disciplines": 85,
+  "patterns": 13,
+  "projectsWithYear": 24,
+  "projectsWithDuration": 17,
+  "avgTagsPerProject": "5.4",
+  "teardownStats": {
+    "hook": {
+      "detected": 1,
+      "probable": 27,
+      "unknown": 73
+    },
+    "context": {
+      "detected": 13,
+      "probable": 18,
+      "unknown": 70
+    },
+    "problem": {
+      "detected": 0,
+      "probable": 14,
+      "unknown": 87
+    },
+    "research": {
+      "detected": 52,
+      "probable": 30,
+      "unknown": 19
+    },
+    "insight": {
+      "detected": 8,
+      "probable": 76,
+      "unknown": 17
+    },
+    "concept": {
+      "detected": 1,
+      "probable": 21,
+      "unknown": 79
+    },
+    "process": {
+      "detected": 19,
+      "probable": 7,
+      "unknown": 75
+    },
+    "prototype": {
+      "detected": 13,
+      "probable": 42,
+      "unknown": 46
+    },
+    "outcome": {
+      "detected": 9,
+      "probable": 59,
+      "unknown": 33
+    },
+    "reflection": {
+      "detected": 0,
+      "probable": 3,
+      "unknown": 98
+    }
+  }
+}

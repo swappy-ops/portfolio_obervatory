@@ -1,0 +1,99 @@
+{
+ "prathyusha": {
+  "home": { "url": "https://prathyusha.in/", "label": "home" },
+  "indexes": [
+   { "url": "https://prathyusha.in/work", "label": "work-passion" },
+   { "url": "https://prathyusha.in/some-projects-close-to-heart", "label": "work-heart" }
+  ],
+  "projects": [
+   { "url": "https://prathyusha.in/autonomous-vehicle-a-project-with-wipro-iisc", "label": "proj-autonomous-vehicle" },
+   { "url": "https://prathyusha.in/sustainable-platformization-with-the-power-of-community", "label": "proj-sustainable-platformization" },
+   { "url": "https://prathyusha.in/aptai-assistive-smart-glasses-for-visually-impaired", "label": "proj-aptai" },
+   { "url": "https://prathyusha.in/mixed-reality-for-healthcare-hololens-2", "label": "proj-mr-healthcare" },
+   { "url": "https://prathyusha.in/digital-transformation-of-indias-largest-psu-bank", "label": "proj-psu-bank" }
+  ]
+ },
+ "deeptamdas": {
+  "home": { "url": "https://deeptamdas.com/", "label": "home" },
+  "indexes": [
+   { "url": "https://deeptamdas.com/work", "label": "work-design" }
+  ],
+  "projects": [
+   { "url": "https://deeptamdas.com/graduation-project-at-walmart", "label": "proj-walmart" },
+   { "url": "https://deeptamdas.com/murmured", "label": "proj-murmured" },
+   { "url": "https://deeptamdas.com/the-room-of-remembrance", "label": "proj-room-of-remembrance" },
+   { "url": "https://deeptamdas.com/the-time-keeper", "label": "proj-time-keeper" },
+   { "url": "https://deeptamdas.com/bambootle-a-mechatronics-exploration", "label": "proj-bambootle" }
+  ]
+ },
+ "pallaviatwork": {
+  "home": { "url": "https://www.pallaviatwork.com/", "label": "home-entry" },
+  "indexes": [
+   { "url": "https://www.pallaviatwork.com/home-page", "label": "work-index" }
+  ],
+  "projects": [
+   { "url": "https://www.pallaviatwork.com/mercedes-benz-research-development-ind", "label": "proj-mbux" },
+   { "url": "https://www.pallaviatwork.com/ai-m", "label": "proj-aim" },
+   { "url": "https://www.pallaviatwork.com/arduino-hi5-0", "label": "proj-hi5" },
+   { "url": "https://www.pallaviatwork.com/hand-e", "label": "proj-hand-e" },
+   { "url": "https://www.pallaviatwork.com/lighbrush", "label": "proj-lightbrush" }
+  ]
+ },
+ "pranjalm": {
+  "home": { "url": "https://pranjalm.myportfolio.com/", "label": "home" },
+  "indexes": [
+   { "url": "https://pranjalm.myportfolio.com/work", "label": "work-index" }
+  ],
+  "projects": [
+   { "url": "https://pranjalm.myportfolio.com/graduation-project-at-abb", "label": "proj-abb" },
+   { "url": "https://pranjalm.myportfolio.com/startezz-design-project-1", "label": "proj-startezz" },
+   { "url": "https://pranjalm.myportfolio.com/bharatnatyam-multimodal-interaction", "label": "proj-bharatnatyam" },
+   { "url": "https://pranjalm.myportfolio.com/protecto-data-meter", "label": "proj-protecto" }
+  ]
+ },
+ "sarikak": {
+  "home": { "url": "https://sarikak.com/work", "label": "work-index-home" },
+  "indexes": [],
+  "projects": [
+   { "url": "https://sarikak.com/global-variables-nutanix-cloud-manager", "label": "proj-nutanix" },
+   { "url": "https://sarikak.com/inclusivity-a-vr-experience", "label": "proj-metavr" },
+   { "url": "https://sarikak.com/sonav-build-deeper-connections", "label": "proj-sonav" },
+   { "url": "https://sarikak.com/passenger-experience-in-autonomous-vehicle", "label": "proj-av-passenger" }
+  ]
+ },
+ "devyanism": {
+  "home": { "url": "https://devyanism.framer.website/", "label": "home" },
+  "indexes": [
+   { "url": "https://devyanism.framer.website/works", "label": "works-index" }
+  ],
+  "projects": [
+   { "url": "https://devyanism.framer.website/graduationproject", "label": "proj-servicenow" },
+   { "url": "https://devyanism.framer.website/waterlogging", "label": "proj-waterlog" },
+   { "url": "https://devyanism.framer.website/darpan", "label": "proj-darpan" },
+   { "url": "https://devyanism.framer.website/chupke", "label": "proj-chupke" },
+   { "url": "https://devyanism.framer.website/kantha", "label": "proj-musevr" }
+  ]
+ },
+ "mandritadesigns": {
+  "home": { "url": "https://mandritadesigns.in/work", "label": "work-index-home" },
+  "indexes": [
+   { "url": "https://mandritadesigns.in/non-projects", "label": "play-index" }
+  ],
+  "projects": [
+   { "url": "https://mandritadesigns.in/uma-service-design-for-rural-maternity-healthcare", "label": "proj-uma" },
+   { "url": "https://mandritadesigns.in/product-assembly-assistance", "label": "proj-ikea" },
+   { "url": "https://mandritadesigns.in/jailbreak-game-with-arduino-uno", "label": "proj-jailbreak" },
+   { "url": "https://mandritadesigns.in/too-much-noise-a-noise-modulation-meter", "label": "proj-noise" }
+  ]
+ },
+ "sunayanadwork": {
+  "home": { "url": "https://sunayanadwork.framer.website/", "label": "home-entry" },
+  "indexes": [
+   { "url": "https://sunayanadwork.framer.website/main-page", "label": "main-page-index" }
+  ],
+  "projects": [
+   { "url": "https://sunayanadwork.framer.website/vr-tour", "label": "vr-tour" },
+   { "url": "https://sunayanadwork.framer.website/about", "label": "about" }
+  ]
+ }
+}

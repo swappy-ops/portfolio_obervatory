@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portoole — Portfolio Navigator</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  
+  :root {
+    --bg: #FAFAFA;
+    --surface: #FFFFFF;
+    --text: #1A1A1A;
+    --text-secondary: #6B7280;
+    --border: #E5E7EB;
+    --radius: 12px;
+    --shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
+    --shadow-lg: 0 10px 25px rgba(0,0,0,0.1);
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* HEADER */
+  .header {
+    text-align: center;
+    padding: 40px 20px 20px;
+  }
+  .logo {
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -2px;
+    margin-bottom: 4px;
+  }
+  .logo span:nth-child(1) { color: #6C5CE7; }
+  .logo span:nth-child(2) { color: #00B894; }
+  .logo span:nth-child(3) { color: #E17055; }
+  .logo span:nth-child(4) { color: #0984E3; }
+  .logo span:nth-child(5) { color: #00CEC9; }
+  .logo span:nth-child(6) { color: #FDCB6E; }
+  .logo span:nth-child(7) { color: #E84393; }
+  .logo span:nth-child(8) { color: #636E72; }
+  .subtitle {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+  }
+
+  /* SEARCH */
+  .search-wrap {
+    max-width: 680px;
+    margin: 0 auto 20px;
+    position: relative;
+  }
+  .search-input {
+    width: 100%;
+    padding: 14px 20px 14px 48px;
+    border: 2px solid var(--border);
+    border-radius: 28px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    background: var(--surface);
+  }
+  .search-input:focus {
+    border-color: #6C5CE7;
+    box-shadow: 0 0 0 3px rgba(108,92,231,0.15);
+  }
+  .search-icon {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-secondary);
+    font-size: 18px;
+  }
+
+  /* STATS BAR */
+  .stats-bar {
+    max-width: 1200px;
+    margin: 0 auto 16px;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  .stats-bar .count { font-weight: 600; color: var(--text); }
+
+  /* TAG FILTERS */
+  .tag-section {
+    max-width: 1200px;
+    margin: 0 auto 24px;
+    padding: 0 20px;
+  }
+  .tag-category {
+    margin-bottom: 10px;
+  }
+  .tag-category-label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+  }
+  .tag-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .tag-chip {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    border: 1.5px solid var(--border);
+    background: var(--surface);
+    cursor: pointer;
+    transition: all 0.15s;
+    user-select: none;
+    white-space: nowrap;
+  }
+  .tag-chip:hover { border-color: #999; }
+  .tag-chip.active {
+    color: #fff;
+    border-color: transparent;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  }
+  .clear-filters {
+    font-size: 12px;
+    color: #6C5CE7;
+    cursor: pointer;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 20px;
+    border: 1.5px solid #6C5CE7;
+    background: transparent;
+    transition: all 0.15s;
+  }
+  .clear-filters:hover { background: #6C5CE7; color: #fff; }
+
+  /* PORTFOLIO GRID */
+  .grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 60px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 24px;
+  }
+  @media (max-width: 768px) {
+    .grid { grid-template-columns: 1fr; gap: 16px; }
+    .logo { font-size: 36px; }
+  }
+
+  /* PORTFOLIO CARD */
+  .card {
+    background: var(--surface);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: box-shadow 0.2s, transform 0.2s;
+    cursor: pointer;
+    border: 1px solid var(--border);
+  }
+  .card:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+  }
+  .card.hidden { display: none; }
+  .card-thumb {
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    display: block;
+    background: #f0f0f0;
+  }
+  .card-body { padding: 16px; }
+  .card-name {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 2px;
+  }
+  .card-role {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+    line-height: 1.4;
+  }
+  .card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-bottom: 12px;
+  }
+  .card-tag {
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 600;
+    color: #fff;
+  }
+  .card-colors {
+    display: flex;
+    gap: 3px;
+    margin-bottom: 10px;
+  }
+  .card-color {
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    border: 1px solid rgba(0,0,0,0.1);
+  }
+  .card-stats {
+    display: flex;
+    gap: 16px;
+    font-size: 11px;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+  }
+  .card-stats strong { color: var(--text); }
+  .card-approach {
+    font-size: 12px;
+    color: var(--text-secondary);
+    font-style: italic;
+    line-height: 1.5;
+    margin-bottom: 12px;
+  }
+  .card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #6C5CE7;
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1.5px solid #6C5CE7;
+    transition: all 0.15s;
+  }
+  .card-link:hover { background: #6C5CE7; color: #fff; }
+
+  /* MODAL */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 1000;
+    overflow-y: auto;
+    padding: 40px 20px;
+  }
+  .modal-overlay.open { display: flex; justify-content: center; align-items: flex-start; }
+  .modal {
+    background: var(--surface);
+    border-radius: 16px;
+    max-width: 900px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.3);
+  }
+  .modal-header {
+    position: sticky;
+    top: 0;
+    background: var(--surface);
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+  }
+  .modal-header h2 { font-size: 22px; }
+  .modal-close {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: none;
+    background: var(--bg);
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s;
+  }
+  .modal-close:hover { background: #e5e5e5; }
+  .modal-body { padding: 24px; }
+  .modal-section { margin-bottom: 24px; }
+  .modal-section h3 {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+  }
+  .modal-role {
+    font-size: 15px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .modal-tagline {
+    font-size: 16px;
+    font-style: italic;
+    color: var(--text);
+    margin-bottom: 16px;
+  }
+  .modal-visual {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--text-secondary);
+  }
+  .modal-palette {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .modal-swatch {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+  .modal-swatch-color {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    border: 1px solid rgba(0,0,0,0.1);
+  }
+  .modal-swatch-hex {
+    font-size: 10px;
+    font-family: monospace;
+    color: var(--text-secondary);
+  }
+  .modal-typography {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--text-secondary);
+  }
+  .modal-layout {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--text-secondary);
+  }
+  .modal-approach {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--text-secondary);
+  }
+  .modal-projects { margin-top: 8px; }
+  .modal-project {
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: 10px;
+    transition: background 0.15s;
+  }
+  .modal-project:hover { background: var(--bg); }
+  .modal-project-title {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .modal-project-desc {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+    line-height: 1.5;
+  }
+  .modal-project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-bottom: 6px;
+  }
+  .modal-project-shows {
+    font-size: 11px;
+    color: #6C5CE7;
+    font-style: italic;
+  }
+  .modal-link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 20px;
+    background: #6C5CE7;
+    color: #fff;
+    border-radius: 24px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: background 0.15s;
+    margin-top: 16px;
+  }
+  .modal-link-btn:hover { background: #5A4BD1; }
+
+  /* NO RESULTS */
+  .no-results {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--text-secondary);
+    grid-column: 1 / -1;
+  }
+  .no-results h3 { font-size: 20px; color: var(--text); margin-bottom: 8px; }
+
+  /* FOOTER */
+  .footer {
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 12px;
+    color: var(--text-secondary);
+    border-top: 1px solid var(--border);
+  }
+  .footer a { color: #6C5CE7; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">
+    <span>P</span><span>o</span><span>r</span><span>t</span><span>o</span><span>o</span><span>l</span><span>e</span>
+  </div>
+  <div class="subtitle">8 NID Portfolios — What the industry looks like right now</div>
+</div>
+
+<div class="search-wrap">
+  <span class="search-icon">&#128269;</span>
+  <input type="text" class="search-input" id="searchInput" placeholder="Search portfolios, projects, tags...">
+</div>
+
+<div class="stats-bar">
+  <span><span class="count" id="resultCount">8</span> portfolios · <span class="count">72</span> projects</span>
+  <button class="clear-filters" id="clearFilters" style="display:none;">Clear all filters</button>
+</div>
+
+<div class="tag-section" id="tagSection"></div>
+
+<div class="grid" id="grid"></div>
+
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="modal"></div>
+</div>
+
+<div class="footer">
+  Portoole — Meeting visual aid · Data captured Aug 2026 · <a href="PORTOOLE.md">Full documentation</a>
+</div>
+
+<script>
+const DATA = window.PORTOOLE_DATA;
+
+// Build tag filter UI
+const tagCategories = DATA.tagTaxonomy;
+const tagSection = document.getElementById('tagSection');
+const activeTags = new Set();
+
+Object.entries(tagCategories).forEach(([catId, tags]) => {
+  const catEl = document.createElement('div');
+  catEl.className = 'tag-category';
+  const label = document.createElement('div');
+  label.className = 'tag-category-label';
+  label.textContent = catId.replace(/([A-Z])/g, ' $1').trim();
+  catEl.appendChild(label);
+  const chips = document.createElement('div');
+  chips.className = 'tag-chips';
+  tags.forEach(tag => {
+    const chip = document.createElement('span');
+    chip.className = 'tag-chip';
+    chip.textContent = tag.label;
+    chip.dataset.tagId = tag.id;
+    chip.dataset.color = tag.color;
+    chip.addEventListener('click', () => {
+      if (activeTags.has(tag.id)) {
+        activeTags.delete(tag.id);
+        chip.classList.remove('active');
+        chip.style.background = '';
+        chip.style.color = '';
+      } else {
+        activeTags.add(tag.id);
+        chip.classList.add('active');
+        chip.style.background = tag.color;
+        chip.style.color = '#fff';
+      }
+      document.getElementById('clearFilters').style.display = activeTags.size ? 'inline-block' : 'none';
+      filterAndRender();
+    });
+    chips.appendChild(chip);
+  });
+  catEl.appendChild(chips);
+  tagSection.appendChild(catEl);
+});
+
+document.getElementById('clearFilters').addEventListener('click', () => {
+  activeTags.clear();
+  document.querySelectorAll('.tag-chip.active').forEach(c => {
+    c.classList.remove('active');
+    c.style.background = '';
+    c.style.color = '';
+  });
+  document.getElementById('clearFilters').style.display = 'none';
+  filterAndRender();
+});
+
+document.getElementById('searchInput').addEventListener('input', filterAndRender);
+
+function filterAndRender() {
+  const query = document.getElementById('searchInput').value.toLowerCase().trim();
+  let visibleCount = 0;
+
+  DATA.portfolios.forEach((p, i) => {
+    const card = document.getElementById('card-' + i);
+    if (!card) return;
+
+    // Check tag filter
+    const portfolioTagIds = new Set(p.portfolioTags);
+    const projectTagIds = new Set();
+    p.projects.forEach(proj => proj.tags.forEach(t => projectTagIds.add(t)));
+    const allTagIds = new Set([...portfolioTagIds, ...projectTagIds]);
+
+    let tagMatch = true;
+    if (activeTags.size > 0) {
+      tagMatch = [...activeTags].some(t => allTagIds.has(t));
+    }
+
+    // Check search
+    let searchMatch = true;
+    if (query) {
+      const searchable = [
+        p.name, p.roleStatement, p.tagline, p.visualStyle, p.designApproach,
+        ...p.projects.map(pr => pr.title + ' ' + pr.description + ' ' + pr.disciplines.join(' ') + ' ' + pr.shows)
+      ].join(' ').toLowerCase();
+      searchMatch = searchable.includes(query);
+    }
+
+    const visible = tagMatch && searchMatch;
+    card.classList.toggle('hidden', !visible);
+    if (visible) visibleCount++;
+  });
+
+  document.getElementById('resultCount').textContent = visibleCount;
+  const noResults = document.getElementById('noResults');
+  if (noResults) noResults.style.display = visibleCount === 0 ? 'block' : 'none';
+}
+
+// Build cards
+const grid = document.getElementById('grid');
+DATA.portfolios.forEach((p, i) => {
+  const card = document.createElement('div');
+  card.className = 'card';
+  card.id = 'card-' + i;
+
+  const thumbSrc = `screenshots/${p.id}-home-desktop.png`;
+  const topTags = p.portfolioTags.slice(0, 6);
+  const projectCount = p.projects.length;
+
+  card.innerHTML = `
+    <img class="card-thumb" src="${thumbSrc}" alt="${p.name}" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#667eea,#764ba2)';this.style.minHeight='180px';">
+    <div class="card-body">
+      <div class="card-name">${p.name}</div>
+      <div class="card-role">${p.roleStatement}</div>
+      <div class="card-tags">${topTags.map(t => {
+        const tagDef = findTag(t);
+        return `<span class="card-tag" style="background:${tagDef ? tagDef.color : '#636E72'}">${tagDef ? tagDef.label : t}</span>`;
+      }).join('')}</div>
+      <div class="card-colors">${p.colorPalette.dominant.slice(0, 6).map(c => `<div class="card-color" style="background:${c}"></div>`).join('')}</div>
+      <div class="card-stats">
+        <span><strong>${projectCount}</strong> projects</span>
+        <span><strong>${p.portfolioTags.length}</strong> disciplines</span>
+      </div>
+      <div class="card-approach">${p.designApproach.split('.')[0]}.</div>
+      <a class="card-link" href="${p.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Visit portfolio &#8599;</a>
+    </div>
+  `;
+
+  card.addEventListener('click', () => openModal(i));
+  grid.appendChild(card);
+});
+
+// No results message
+const noResults = document.createElement('div');
+noResults.className = 'no-results';
+noResults.id = 'noResults';
+noResults.style.display = 'none';
+noResults.innerHTML = '<h3>No portfolios match</h3><p>Try adjusting your search or filters</p>';
+grid.appendChild(noResults);
+
+function findTag(tagId) {
+  for (const cat of Object.values(tagCategories)) {
+    const found = cat.find(t => t.id === tagId);
+    if (found) return found;
+  }
+  return null;
+}
+
+// Modal
+const modalOverlay = document.getElementById('modalOverlay');
+const modal = document.getElementById('modal');
+
+function openModal(idx) {
+  const p = DATA.portfolios[idx];
+  const topTags = p.portfolioTags.slice(0, 8);
+
+  modal.innerHTML = `
+    <div class="modal-header">
+      <h2>${p.name}</h2>
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-section">
+        <div class="modal-role">${p.roleStatement}</div>
+        <div class="modal-tagline">"${p.tagline}"</div>
+      </div>
+      <div class="modal-section">
+        <h3>Visual Style</h3>
+        <div class="modal-visual">${p.visualStyle}</div>
+      </div>
+      <div class="modal-section">
+        <h3>Color Palette</h3>
+        <div class="modal-palette">
+          ${p.colorPalette.dominant.map(c => `
+            <div class="modal-swatch">
+              <div class="modal-swatch-color" style="background:${c}"></div>
+              <span class="modal-swatch-hex">${c}</span>
+            </div>
+          `).join('')}
+        </div>
+        <p style="font-size:12px;color:var(--text-secondary);margin-top:8px;">${p.colorPalette.description}</p>
+      </div>
+      <div class="modal-section">
+        <h3>Typography</h3>
+        <div class="modal-typography">
+          <strong>Headings:</strong> ${p.typography.heading}<br>
+          <strong>Body:</strong> ${p.typography.body}<br>
+          <strong>Hierarchy:</strong> ${p.typography.hierarchy}
+        </div>
+      </div>
+      <div class="modal-section">
+        <h3>Layout Pattern</h3>
+        <div class="modal-layout">${p.layoutPattern}</div>
+      </div>
+      <div class="modal-section">
+        <h3>Design Approach</h3>
+        <div class="modal-approach">${p.designApproach}</div>
+      </div>
+      <div class="modal-section">
+        <h3>Discipline Tags (${p.portfolioTags.length})</h3>
+        <div class="card-tags" style="margin-top:8px;">
+          ${topTags.map(t => {
+            const tagDef = findTag(t);
+            return `<span class="card-tag" style="background:${tagDef ? tagDef.color : '#636E72'}">${tagDef ? tagDef.label : t}</span>`;
+          }).join('')}
+        </div>
+      </div>
+      <div class="modal-section">
+        <h3>Projects (${p.projects.length})</h3>
+        <div class="modal-projects">
+          ${p.projects.map(pr => `
+            <div class="modal-project">
+              <div class="modal-project-title">${pr.title}</div>
+              <div class="modal-project-desc">${pr.description}</div>
+              <div class="modal-project-tags">
+                ${pr.tags.map(t => {
+                  const tagDef = findTag(t);
+                  return `<span class="card-tag" style="background:${tagDef ? tagDef.color : '#636E72'};font-size:9px;padding:1px 6px;">${tagDef ? tagDef.label : t}</span>`;
+                }).join('')}
+              </div>
+              <div class="modal-project-shows">Shows: ${pr.shows}</div>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+      <a class="modal-link-btn" href="${p.url}" target="_blank" rel="noopener">Visit ${p.name}'s portfolio &#8599;</a>
+    </div>
+  `;
+
+  modalOverlay.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+  modalOverlay.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+modalOverlay.addEventListener('click', (e) => {
+  if (e.target === modalOverlay) closeModal();
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeModal();
+});
+</script>
+
+<script src="portoole-data.js"></script>
+</body>
+</html>

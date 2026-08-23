@@ -1,0 +1,869 @@
+{
+ "home-entry": {
+  "finalUrl": "https://www.pallaviatwork.com/",
+  "title": "Designerd | Pallavi's Portfolio",
+  "lang": "en",
+  "description": null,
+  "scrollHeight": 1000,
+  "innerW": 1440,
+  "innerH": 1000,
+  "linkCount": 2,
+  "links": [
+   {
+    "text": "Pallavi",
+    "href": "https://www.pallaviatwork.com/home-page"
+   },
+   {
+    "text": "",
+    "href": "https://www.pallaviatwork.com/home-page"
+   }
+  ],
+  "videos": [],
+  "iframes": [
+   {
+    "src": "https://www-pallaviatwork-com.filesusr.com/html/826576_3d536f3305356f248882e1326f28d573.html",
+    "kind": "unknown",
+    "visible": false,
+    "area": "0x0"
+   }
+  ],
+  "canvases": [],
+  "bgImageNodes": 0,
+  "images": [
+   {
+    "src": "https://static.wixstatic.com/media/826576_6184ab49d5f142888de05e927465e520~mv2.gif",
+    "alt": "for wix.gif",
+    "loaded": true,
+    "vw": 0,
+    "vh": 0
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_b99bd42764d646f599f2401c26f8a159~mv2.png/v1/fill/w_1440,h_976,al_c,q_90,usm_0.66_1.00_0.01,enc_avi",
+    "alt": "dESIGNERD-Screenshot 1835305_edited.png",
+    "loaded": true,
+    "vw": 1440,
+    "vh": 976
+   }
+  ],
+  "imageCount": 2,
+  "loadedImages": 2,
+  "headings": [],
+  "navTexts": [],
+  "bodyTextLength": 0,
+  "sections": 1,
+  "buttonTexts": [],
+  "customCursorDeclared": false,
+  "stickyNav": {
+   "navFound": false,
+   "position": null,
+   "staysVisibleAfterScroll": false
+  },
+  "hoverTests": [],
+  "consoleErrors": [
+   "REQFAIL https://frog.wix.com/bolt-performance",
+   "REQFAIL https://frog.wix.com/bpm",
+   "REQFAIL https://panorama.wixapps.net/api/v1/bulklog",
+   "REQFAIL https://frog.wix.com/bolt-performance",
+   "REQFAIL https://panorama.wixapps.net/api/v1/bulklog"
+  ]
+ },
+ "work-index": {
+  "finalUrl": "https://www.pallaviatwork.com/home-page",
+  "title": "Pallavi Saratkar | Interaction design",
+  "lang": "en",
+  "description": "Pallavi Saratkar is an Interaction Designer from NID, brimming with fresh ideas. Tags: UI/UX, HCI, UX, User Experience, Interaction Design, NID",
+  "scrollHeight": 5663,
+  "innerW": 1440,
+  "innerH": 1000,
+  "linkCount": 15,
+  "links": [
+   {
+    "text": "Pallavi",
+    "href": "https://www.pallaviatwork.com/home-page"
+   },
+   {
+    "text": "",
+    "href": "https://www.pallaviatwork.com/mercedes-benz-research-development-ind"
+   },
+   {
+    "text": "",
+    "href": "https://www.pallaviatwork.com/google-multimodal"
+   },
+   {
+    "text": "",
+    "href": "https://www.pallaviatwork.com/ai-m"
+   },
+   {
+    "text": "",
+    "href": "https://www.pallaviatwork.com/ai-m"
+   },
+   {
+    "text": "",
+    "href": "https://www.pallaviatwork.com/sisyphus"
+   },
+   {
+    "text": "",
+    "href": "https://www.pallaviatwork.com/arduino-hi5-0"
+   },
+   {
+    "text": "",
+    "href": "https://www.pallaviatwork.com/bhaiya-auto"
+   },
+   {
+    "text": "",
+    "href": "https://www.pallaviatwork.com/main-page-light-mode"
+   },
+   {
+    "text": "",
+    "href": "https://www.pallaviatwork.com/lighbrush"
+   },
+   {
+    "text": "",
+    "href": "https://www.pallaviatwork.com/research-paper"
+   },
+   {
+    "text": "",
+    "href": "https://www.pallaviatwork.com/bharatnatyam"
+   },
+   {
+    "text": "",
+    "href": "https://www.pallaviatwork.com/hand-e"
+   },
+   {
+    "text": "",
+    "href": "https://www.pallaviatwork.com/road-safety"
+   },
+   {
+    "text": "",
+    "href": "https://www.pallaviatwork.com/shortcut-to-smart-dp"
+   }
+  ],
+  "videos": [],
+  "iframes": [
+   {
+    "src": "https://www-pallaviatwork-com.filesusr.com/html/826576_3d536f3305356f248882e1326f28d573.html",
+    "kind": "unknown",
+    "visible": true,
+    "area": "746x83"
+   }
+  ],
+  "canvases": [],
+  "bgImageNodes": 0,
+  "images": [
+   {
+    "src": "https://static.wixstatic.com/media/826576_6184ab49d5f142888de05e927465e520~mv2.gif",
+    "alt": "for wix.gif",
+    "loaded": true,
+    "vw": 159,
+    "vh": 86
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_d21a857571954506ac250f034dcc4400~mv2.png/v1/fill/w_1821,h_538,al_c,q_90,usm_0.66_1.00_0.01,enc_avi",
+    "alt": "Frame 70.png",
+    "loaded": true,
+    "vw": 1821,
+    "vh": 538
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_18cc9623189e43a7bfdce9de13a1c67b~mv2.png/v1/fill/w_181,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,",
+    "alt": "Asset 3-8.png",
+    "loaded": true,
+    "vw": 181,
+    "vh": 42
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_e738c9cbf5564040a10f4d5d33e9477d~mv2.png/v1/fill/w_18,h_16,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "Pencil Emoji.png",
+    "loaded": true,
+    "vw": 18,
+    "vh": 16
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_a3b106cc961843fa970eca839d7412b9~mv2.png/v1/fill/w_24,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "Waving Hand Emoji [Free Download IOS Emojis].png",
+    "loaded": true,
+    "vw": 24,
+    "vh": 22
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_6184ab49d5f142888de05e927465e520~mv2.gif",
+    "alt": "for wix.gif",
+    "loaded": true,
+    "vw": 344,
+    "vh": 204
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_b107ae2a025b42a492833ddf8d16e7fd~mv2.png/v1/fill/w_68,h_68,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "mercedes-benz-logo-8.png",
+    "loaded": true,
+    "vw": 68,
+    "vh": 68
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_8644846db27144729744d7ed0dfe8922~mv2.png/v1/fill/w_170,h_45,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,",
+    "alt": "Mercedes-Benz since July 2025.png",
+    "loaded": true,
+    "vw": 170,
+    "vh": 45
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_84e9fa4cb4a94069a192a573c8bcc2c4~mv2.png/v1/fill/w_67,h_45,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "image 114.png",
+    "loaded": true,
+    "vw": 67,
+    "vh": 45
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_f8dedc819fad4c36a3277120b7ab1cbc~mv2.png/v1/fill/w_200,h_20,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,",
+    "alt": "Royal Society of Arts.png",
+    "loaded": true,
+    "vw": 200,
+    "vh": 20
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_4c0c4c6b274a4ff4b5d83eff7d4f15e2~mv2.png/v1/fill/w_262,h_20,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,",
+    "alt": "National Institute of Design.png",
+    "loaded": true,
+    "vw": 262,
+    "vh": 20
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_53a0fb913ac341e28c151c75102626b7~mv2.png/v1/fill/w_67,h_57,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "image 115.png",
+    "loaded": true,
+    "vw": 67,
+    "vh": 57
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_82976bbf3b754408a62ea2525f3c56e0~mv2.png/v1/fill/w_73,h_73,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "image 116.png",
+    "loaded": true,
+    "vw": 73,
+    "vh": 73
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_ff5cf0f4eeb24fd381cd5c341f091d99~mv2.png/v1/fill/w_389,h_20,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,",
+    "alt": "National Institute of Fashion Technology.png",
+    "loaded": true,
+    "vw": 389,
+    "vh": 20
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_998b2b103a7e4044a898b325766dafa1~mv2.png/v1/fill/w_182,h_68,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,",
+    "alt": "image 117.png",
+    "loaded": true,
+    "vw": 182,
+    "vh": 68
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_107157bd782a4c598010deecf910f338~mv2.png/v1/fill/w_73,h_73,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "image 118.png",
+    "loaded": true,
+    "vw": 73,
+    "vh": 73
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_150788faa9224d3293b4ee57552e84d1~mv2.png/v1/fill/w_541,h_20,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,",
+    "alt": "CHItaly 2025 _ Published & Presented HCI Research Paper.png",
+    "loaded": true,
+    "vw": 541,
+    "vh": 20
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_cd8335ef8a264eb5a0687896b671f2cf~mv2.png/v1/fill/w_22,h_23,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "Group 265.png",
+    "loaded": true,
+    "vw": 22,
+    "vh": 23
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_15ce70aedbb04a68980bf4240a06e150~mv2.png/v1/fill/w_279,h_279,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Group 148.png",
+    "loaded": true,
+    "vw": 279,
+    "vh": 279
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_cd8335ef8a264eb5a0687896b671f2cf~mv2.png/v1/fill/w_22,h_23,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "Group 265.png",
+    "loaded": true,
+    "vw": 22,
+    "vh": 23
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_14ccc2c6129b479481c25e2221945869~mv2.png/v1/fill/w_279,h_279,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Artboard 4 copy 5.png",
+    "loaded": true,
+    "vw": 279,
+    "vh": 279
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_cd8335ef8a264eb5a0687896b671f2cf~mv2.png/v1/fill/w_22,h_23,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "Group 265.png",
+    "loaded": true,
+    "vw": 22,
+    "vh": 23
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_ae8a419d425b4aca9dfac4b7d3591f10~mv2.png/v1/fill/w_279,h_279,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Artboard 4 copy 10.png",
+    "loaded": true,
+    "vw": 279,
+    "vh": 279
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_cd8335ef8a264eb5a0687896b671f2cf~mv2.png/v1/fill/w_22,h_23,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "Group 265.png",
+    "loaded": true,
+    "vw": 22,
+    "vh": 23
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_0ae1d68651e34bb8907a68cf9f8aa393~mv2.png/v1/fill/w_279,h_279,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "tui thumbnail.png",
+    "loaded": true,
+    "vw": 279,
+    "vh": 279
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_cd8335ef8a264eb5a0687896b671f2cf~mv2.png/v1/fill/w_22,h_23,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "Group 265.png",
+    "loaded": true,
+    "vw": 22,
+    "vh": 23
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_b2af26c90aed4da9a84fd17fd16dc12f~mv2.png/v1/fill/w_279,h_279,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Artboard 4 copy 9.png",
+    "loaded": true,
+    "vw": 279,
+    "vh": 279
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_dffeffe009af44ab81f15a2513dc80bd~mv2.png/v1/fill/w_279,h_279,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Artboard 4 copy 7.png",
+    "loaded": true,
+    "vw": 279,
+    "vh": 279
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_cd8335ef8a264eb5a0687896b671f2cf~mv2.png/v1/fill/w_22,h_23,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "Group 265.png",
+    "loaded": true,
+    "vw": 22,
+    "vh": 23
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_cd8335ef8a264eb5a0687896b671f2cf~mv2.png/v1/fill/w_22,h_23,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "Group 265.png",
+    "loaded": true,
+    "vw": 22,
+    "vh": 23
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_13e9e5c2f7634276b5700c50fb89b7ba~mv2.png/v1/fill/w_279,h_279,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Asset 1-8.png",
+    "loaded": true,
+    "vw": 279,
+    "vh": 279
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_cd8335ef8a264eb5a0687896b671f2cf~mv2.png/v1/fill/w_22,h_23,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "Group 265.png",
+    "loaded": true,
+    "vw": 22,
+    "vh": 23
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_23c431ac791140919873c717aeadd977~mv2.png/v1/crop/x_0,y_0,w_920,h_921/fill/w_279,h_279,al_c,q_85,us",
+    "alt": "Group 146.png",
+    "loaded": true,
+    "vw": 279,
+    "vh": 279
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_cd8335ef8a264eb5a0687896b671f2cf~mv2.png/v1/fill/w_22,h_23,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "Group 265.png",
+    "loaded": true,
+    "vw": 22,
+    "vh": 23
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_ff46852add414a5d9d317d9cbabf3e40~mv2.png/v1/crop/x_479,y_247,w_901,h_906/fill/w_273,h_279,al_c,q_8",
+    "alt": "papers.png",
+    "loaded": true,
+    "vw": 273,
+    "vh": 279
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_f6865a1bff0647ac8e7bffd1a61a1e0b~mv2.png/v1/fill/w_279,h_279,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "bharatnatyam foot-8.png",
+    "loaded": true,
+    "vw": 279,
+    "vh": 279
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_cd8335ef8a264eb5a0687896b671f2cf~mv2.png/v1/fill/w_22,h_23,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "Group 265.png",
+    "loaded": true,
+    "vw": 22,
+    "vh": 23
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_cd8335ef8a264eb5a0687896b671f2cf~mv2.png/v1/fill/w_22,h_23,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "Group 265.png",
+    "loaded": true,
+    "vw": 22,
+    "vh": 23
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_1ab104d116c845fd95d60850eae23f05~mv2.png/v1/fill/w_279,h_279,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Artboard 4 copy 6.png",
+    "loaded": true,
+    "vw": 279,
+    "vh": 279
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_2eec0c8ee79442f6b611fcce9f3b82f6~mv2.png/v1/fill/w_279,h_279,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Group 141.png",
+    "loaded": true,
+    "vw": 279,
+    "vh": 279
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_cd8335ef8a264eb5a0687896b671f2cf~mv2.png/v1/fill/w_22,h_23,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "Group 265.png",
+    "loaded": true,
+    "vw": 22,
+    "vh": 23
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_cd8335ef8a264eb5a0687896b671f2cf~mv2.png/v1/fill/w_22,h_23,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "alt": "Group 265.png",
+    "loaded": true,
+    "vw": 22,
+    "vh": 23
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_e4f0539a15384dbbbabb3f4c8e13a9cb~mv2.png/v1/fill/w_279,h_279,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Artboard 4 copy 8.png",
+    "loaded": true,
+    "vw": 279,
+    "vh": 279
+   }
+  ],
+  "imageCount": 43,
+  "loadedImages": 43,
+  "headings": [
+   {
+    "level": "h2",
+    "text": "Interaction designer"
+   },
+   {
+    "level": "h2",
+    "text": "Hi, I am a creative & welcome to the inside of my brain!"
+   },
+   {
+    "level": "h2",
+    "text": "It is colourful, loud and busy. Take a peek at who I am when I am not distracted by the nearest dog."
+   },
+   {
+    "level": "h1",
+    "text": "Experiments in creativity."
+   },
+   {
+    "level": "h3",
+    "text": "Pallaviatwork01@gmail.com"
+   }
+  ],
+  "navTexts": [
+   "Pallavi"
+  ],
+  "bodyTextLength": 3011,
+  "sections": 3,
+  "buttonTexts": [],
+  "customCursorDeclared": false,
+  "stickyNav": {
+   "navFound": true,
+   "position": "sticky",
+   "staysVisibleAfterScroll": true
+  },
+  "hoverTests": [],
+  "filterTest": {
+   "filterCandidates": [],
+   "tested": false
+  },
+  "consoleErrors": [
+   "REQFAIL https://panorama.wixapps.net/api/v1/bulklog",
+   "REQFAIL https://panorama.wixapps.net/api/v1/bulklog",
+   "REQFAIL https://panorama.wixapps.net/api/v1/bulklog",
+   "public/pages/klx06.js: Unexpected token (1:0)\n\n> 1 | <!DOCTYPE html>\n    | ^\n  2 | <html lang=\"en\">\n  3 | <head>\n  4 |  ",
+   "REQFAIL https://frog.wix.com/bpm",
+   "REQFAIL https://frog.wix.com/bolt-performance",
+   "REQFAIL https://panorama.wixapps.net/api/v1/bulklog",
+   "REQFAIL https://panorama.wixapps.net/api/v1/bulklog"
+  ]
+ },
+ "proj-mbux": {
+  "finalUrl": "https://www.pallaviatwork.com/mercedes-benz-research-development-ind",
+  "title": "Mercedes-Benz R&D | Pallavi's Portfolio",
+  "lang": "en",
+  "description": null,
+  "scrollHeight": 3790,
+  "innerW": 1440,
+  "innerH": 1000,
+  "linkCount": 1,
+  "links": [
+   {
+    "text": "Pallavi",
+    "href": "https://www.pallaviatwork.com/home-page"
+   }
+  ],
+  "videos": [],
+  "iframes": [
+   {
+    "src": "https://www-pallaviatwork-com.filesusr.com/html/826576_3d536f3305356f248882e1326f28d573.html",
+    "kind": "unknown",
+    "visible": true,
+    "area": "746x83"
+   }
+  ],
+  "canvases": [],
+  "bgImageNodes": 0,
+  "images": [
+   {
+    "src": "https://static.wixstatic.com/media/826576_6184ab49d5f142888de05e927465e520~mv2.gif",
+    "alt": "for wix.gif",
+    "loaded": true,
+    "vw": 159,
+    "vh": 86
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_ab27d6a9658e488b86dd8811faddd4e3~mv2.png/v1/fill/w_762,h_218,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Group 3.png",
+    "loaded": true,
+    "vw": 762,
+    "vh": 218
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_6c277693d4f24037a220f07c11b46a29~mv2.gif",
+    "alt": "mb logo.gif",
+    "loaded": true,
+    "vw": 271,
+    "vh": 257
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_ff082c4c6c1d41c59ede3d471a287392~mv2.png/v1/fill/w_1165,h_965,al_c,q_90,usm_0.66_1.00_0.01,enc_avi",
+    "alt": "Frame 4.png",
+    "loaded": true,
+    "vw": 1165,
+    "vh": 965
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_ebb9c576603b4554b40689a0c4581db4~mv2.png/v1/fill/w_1025,h_302,al_c,q_85,usm_0.66_1.00_0.01,enc_avi",
+    "alt": "Group 2.png",
+    "loaded": true,
+    "vw": 1025,
+    "vh": 302
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_364c25af088942269df3a9dc3a422897~mv2.png/v1/crop/x_15,y_410,w_2852,h_199/fill/w_1330,h_93,al_c,q_8",
+    "alt": "Frame 5.png",
+    "loaded": true,
+    "vw": 1330,
+    "vh": 93
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_f64cdb0c62054f94875dccf83cd59e83~mv2.png/v1/fill/w_991,h_947,al_c,q_90,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Frame 9.png",
+    "loaded": true,
+    "vw": 991,
+    "vh": 947
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_4f07a6b6b80441a8bd54e91b56f13956~mv2.png/v1/fill/w_980,h_243,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Rectangle 3.png",
+    "loaded": true,
+    "vw": 980,
+    "vh": 243
+   }
+  ],
+  "imageCount": 8,
+  "loadedImages": 8,
+  "headings": [
+   {
+    "level": "h3",
+    "text": "Pallaviatwork01@gmail.com"
+   }
+  ],
+  "navTexts": [
+   "Pallavi"
+  ],
+  "bodyTextLength": 61,
+  "sections": 4,
+  "buttonTexts": [],
+  "customCursorDeclared": false,
+  "stickyNav": {
+   "navFound": true,
+   "position": "sticky",
+   "staysVisibleAfterScroll": true
+  },
+  "consoleErrors": [
+   "REQFAIL https://frog.wix.com/bolt-performance",
+   "REQFAIL https://frog.wix.com/bpm",
+   "REQFAIL https://panorama.wixapps.net/api/v1/bulklog",
+   "REQFAIL https://panorama.wixapps.net/api/v1/bulklog",
+   "REQFAIL https://panorama.wixapps.net/api/v1/bulklog"
+  ]
+ },
+ "proj-aim": {
+  "finalUrl": "https://www.pallaviatwork.com/ai-m",
+  "title": "ai.m | Pallavi's Portfolio",
+  "lang": "en",
+  "description": null,
+  "scrollHeight": 10962,
+  "innerW": 1440,
+  "innerH": 1000,
+  "linkCount": 9,
+  "links": [
+   {
+    "text": "Pallavi",
+    "href": "https://www.pallaviatwork.com/home-page"
+   },
+   {
+    "text": "design brief",
+    "href": "https://www.pallaviatwork.com/ai-m"
+   },
+   {
+    "text": "problem areas",
+    "href": "https://www.pallaviatwork.com/ai-m"
+   },
+   {
+    "text": "research validation",
+    "href": "https://www.pallaviatwork.com/ai-m"
+   },
+   {
+    "text": "Systems thinking",
+    "href": "https://www.pallaviatwork.com/ai-m"
+   },
+   {
+    "text": "Gartner's trend curve",
+    "href": "https://www.pallaviatwork.com/ai-m"
+   },
+   {
+    "text": "Mental models",
+    "href": "https://www.pallaviatwork.com/ai-m"
+   },
+   {
+    "text": "Features",
+    "href": "https://www.pallaviatwork.com/ai-m"
+   },
+   {
+    "text": "prototype",
+    "href": "https://www.pallaviatwork.com/ai-m"
+   }
+  ],
+  "videos": [],
+  "iframes": [
+   {
+    "src": "https://www-pallaviatwork-com.filesusr.com/html/826576_3d536f3305356f248882e1326f28d573.html",
+    "kind": "unknown",
+    "visible": true,
+    "area": "746x83"
+   },
+   {
+    "src": "https://www.youtube.com/embed/owNHcFb3Ka4?autoplay=0&mute=0&controls=1&loop=0&origin=https%3A%2F%2Fwww.pallaviatwork.com&playsinline=1&enablejsapi=1&widgetid=1&",
+    "kind": "youtube",
+    "visible": true,
+    "area": "1107x625"
+   }
+  ],
+  "canvases": [],
+  "bgImageNodes": 0,
+  "images": [
+   {
+    "src": "https://static.wixstatic.com/media/826576_6184ab49d5f142888de05e927465e520~mv2.gif",
+    "alt": "for wix.gif",
+    "loaded": true,
+    "vw": 159,
+    "vh": 86
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_ed666c3209b64cba90cd1ed4bda3b6a7~mv2.png/v1/fill/w_1355,h_1660,al_c,q_95,usm_0.66_1.00_0.01,enc_av",
+    "alt": "3r.png",
+    "loaded": true,
+    "vw": 1355,
+    "vh": 1660
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_32f774e7f2984572849a78cb239c9e0d~mv2.png/v1/fill/w_1562,h_1605,al_c,q_95,usm_0.66_1.00_0.01,enc_av",
+    "alt": "7r.png",
+    "loaded": true,
+    "vw": 1562,
+    "vh": 1605
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_2a5ad9d727e34fedb3564598c10c3057~mv2.png/v1/fill/w_906,h_494,al_c,q_90,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Slice 14.png",
+    "loaded": true,
+    "vw": 906,
+    "vh": 494
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_0e1247045f2741de8c623c77557e7db2~mv2.png/v1/fill/w_906,h_939,al_c,q_90,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Slice 15.png",
+    "loaded": true,
+    "vw": 906,
+    "vh": 939
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_a9091bbdb3224b89b88da81939a16a58~mv2.png/v1/crop/x_0,y_1196,w_1233,h_2429/fill/w_780,h_1538,al_c,q",
+    "alt": "1r.png",
+    "loaded": true,
+    "vw": 780,
+    "vh": 1538
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_a0dbc7e3012a4d0cb1ec82e0e8ad091f~mv2.png/v1/fill/w_1145,h_505,al_c,q_90,usm_0.66_1.00_0.01,enc_avi",
+    "alt": "slice 1.png",
+    "loaded": true,
+    "vw": 1145,
+    "vh": 505
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_7bc0e90b395a4a30923da05169c27d69~mv2.png/v1/fill/w_906,h_108,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Slice 2.png",
+    "loaded": true,
+    "vw": 906,
+    "vh": 108
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_1e4b165b3994420783bcd3de4ef1c07d~mv2.png/v1/fill/w_906,h_795,al_c,q_90,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Slice 3.png",
+    "loaded": true,
+    "vw": 906,
+    "vh": 795
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_268ef5ea6a164c17a5d1758bad5738ec~mv2.png/v1/fill/w_737,h_683,al_c,q_90,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Slice 5.png",
+    "loaded": true,
+    "vw": 737,
+    "vh": 683
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_a9091bbdb3224b89b88da81939a16a58~mv2.png/v1/fill/w_2167,h_3775,al_c,q_95,usm_0.66_1.00_0.01,enc_av",
+    "alt": "1r.png",
+    "loaded": true,
+    "vw": 2167,
+    "vh": 3775
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_ed666c3209b64cba90cd1ed4bda3b6a7~mv2.png/v1/fill/w_2152,h_2250,al_c,q_95,usm_0.66_1.00_0.01,enc_av",
+    "alt": "3r.png",
+    "loaded": true,
+    "vw": 2152,
+    "vh": 2250
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_30c0dad39aca47229738a44539226475~mv2.png/v1/fill/w_906,h_256,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Slice 13.png",
+    "loaded": true,
+    "vw": 906,
+    "vh": 256
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_5acbaec880ce4abeb2f6b881fbcef912~mv2.png/v1/fill/w_1816,h_1865,al_c,q_95,usm_0.66_1.00_0.01,enc_av",
+    "alt": "7r.png",
+    "loaded": true,
+    "vw": 1816,
+    "vh": 1865
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_bb879bbbf8a84d09a91e187f85cbe078~mv2.png/v1/fill/w_1256,h_461,al_c,q_90,usm_0.66_1.00_0.01,enc_avi",
+    "alt": "Slice 8.png",
+    "loaded": true,
+    "vw": 1256,
+    "vh": 461
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_e80021014aa74d869c1d6af6e308c1ef~mv2.png/v1/fill/w_1051,h_591,al_c,q_90,usm_0.66_1.00_0.01,enc_avi",
+    "alt": "Slice 10.png",
+    "loaded": true,
+    "vw": 1051,
+    "vh": 591
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_5972e4c766054134bbdb782f68216d53~mv2.png/v1/fill/w_906,h_318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "alt": "Slice 12.png",
+    "loaded": true,
+    "vw": 906,
+    "vh": 318
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_bbd43b9affb84896af57205750b302e4~mv2.png/v1/fill/w_1155,h_1657,al_c,q_90,usm_0.66_1.00_0.01,enc_av",
+    "alt": "Slice 11.png",
+    "loaded": true,
+    "vw": 1155,
+    "vh": 1657
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_ed666c3209b64cba90cd1ed4bda3b6a7~mv2.png/v1/fill/w_1651,h_1419,al_c,q_95,usm_0.66_1.00_0.01,enc_av",
+    "alt": "3r.png",
+    "loaded": true,
+    "vw": 1651,
+    "vh": 1419
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_5a750669b61c43cc8fc7c2d1bd24e25d~mv2.png/v1/fill/w_1316,h_1259,al_c,q_90,usm_0.66_1.00_0.01,enc_av",
+    "alt": "Slice 4.png",
+    "loaded": true,
+    "vw": 1316,
+    "vh": 1259
+   },
+   {
+    "src": "https://static.wixstatic.com/media/826576_01f6d883cbbc4587a24f70e3aa7be52d~mv2.png/v1/fill/w_1090,h_904,al_c,q_90,usm_0.66_1.00_0.01,enc_avi",
+    "alt": "Slice 6.png",
+    "loaded": true,
+    "vw": 1090,
+    "vh": 904
+   }
+  ],
+  "imageCount": 21,
+  "loadedImages": 21,
+  "headings": [
+   {
+    "level": "h3",
+    "text": "Pallaviatwork01@gmail.com"
+   }
+  ],
+  "navTexts": [
+   "Pallavi",
+   "design brief",
+   "problem areas",
+   "research validation",
+   "Systems thinking",
+   "Gartner's trend curve",
+   "Mental models",
+   "Features",
+   "prototype"
+  ],
+  "bodyTextLength": 175,
+  "sections": 2,
+  "buttonTexts": [],
+  "customCursorDeclared": false,
+  "stickyNav": {
+   "navFound": true,
+   "position": "sticky",
+   "staysVisibleAfterScroll": true
+  },
+  "consoleErrors": [
+   "REQFAIL https://panorama.wixapps.net/api/v1/bulklog",
+   "REQFAIL https://frog.wix.com/bolt-performance",
+   "REQFAIL https://frog.wix.com/bpm",
+   "REQFAIL https://panorama.wixapps.net/api/v1/bulklog",
+   "REQFAIL https://panorama.wixapps.net/api/v1/bulklog",
+   "Permissions policy violation: compute-pressure is not allowed in this document."
+  ]
+ }
+}

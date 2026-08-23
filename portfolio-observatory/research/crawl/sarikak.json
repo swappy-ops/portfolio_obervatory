@@ -1,0 +1,478 @@
+{
+ "work-index-home": {
+  "finalUrl": "https://sarikak.com/work",
+  "title": "Sarika Kandasamy - Work",
+  "lang": "en-US",
+  "description": "Interaction Designer from National Institute of Design Bangalore",
+  "scrollHeight": 3840,
+  "innerW": 1440,
+  "innerH": 1000,
+  "linkCount": 19,
+  "links": [
+   {
+    "text": "Work",
+    "href": "https://sarikak.com/work"
+   },
+   {
+    "text": "About Me",
+    "href": "https://sarikak.com/about"
+   },
+   {
+    "text": "",
+    "href": "https://www.behance.net/Sarika_K"
+   },
+   {
+    "text": "",
+    "href": "https://www.linkedin.com/in/sarikak/"
+   },
+   {
+    "text": "",
+    "href": "https://medium.com/@sarikak1096"
+   },
+   {
+    "text": "Work",
+    "href": "https://sarikak.com/work"
+   },
+   {
+    "text": "About Me",
+    "href": "https://sarikak.com/about"
+   },
+   {
+    "text": "SK",
+    "href": "https://sarikak.com/work"
+   },
+   {
+    "text": "",
+    "href": "https://www.behance.net/Sarika_K"
+   },
+   {
+    "text": "",
+    "href": "https://www.linkedin.com/in/sarikak/"
+   },
+   {
+    "text": "",
+    "href": "https://medium.com/@sarikak1096"
+   },
+   {
+    "text": "Global Variables: Nutanix Cloud Manager",
+    "href": "https://sarikak.com/global-variables-nutanix-cloud-manager"
+   },
+   {
+    "text": "NCM: Elevating User Experience with AI",
+    "href": "https://sarikak.com/nutanix-elevating-user-experience-with-ai"
+   },
+   {
+    "text": "Aavartan: Digital Literacy for India",
+    "href": "https://sarikak.com/aavartan-bridging-gaps-building-futures"
+   },
+   {
+    "text": "Predis.ai: Expanding Small Businesses with AI",
+    "href": "https://sarikak.com/ai-business-assistant"
+   },
+   {
+    "text": "SoNav: Build Deeper Connections with AR",
+    "href": "https://sarikak.com/sonav-build-deeper-connections"
+   },
+   {
+    "text": "Introducing Multimodality in YouTube Music",
+    "href": "https://sarikak.com/youtube-music-redesign"
+   },
+   {
+    "text": "Meta VR: Creating An Inclusive Workplace for Autists",
+    "href": "https://sarikak.com/inclusivity-a-vr-experience"
+   },
+   {
+    "text": "Passenger Experience in Fully Autonomous Vehicles",
+    "href": "https://sarikak.com/passenger-experience-in-autonomous-vehicle"
+   }
+  ],
+  "videos": [],
+  "iframes": [],
+  "canvases": [],
+  "bgImageNodes": 3,
+  "images": [
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/7910ea4d-a139-4ac2-9710-90c31d526e71_carw_4x3x1920.png?h=0a04e775f2298038bb",
+    "alt": "",
+    "loaded": true,
+    "vw": 635,
+    "vh": 477
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/8f258d69-f9e8-46de-b453-b6cf0e439de8_carw_4x3x1920.png?h=399758c7c6515a73d4",
+    "alt": "",
+    "loaded": true,
+    "vw": 635,
+    "vh": 477
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/998fb797-21bc-4b23-bb48-e9ee2c1889c0_rwc_0x58x3230x2422x1920.png?h=93d6738d",
+    "alt": "",
+    "loaded": true,
+    "vw": 635,
+    "vh": 477
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/e70447d5-fe0d-46c1-9466-68e745c88bef_rwc_0x58x3230x2422x1920.png?h=e1547e54",
+    "alt": "",
+    "loaded": true,
+    "vw": 635,
+    "vh": 477
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/8a44103c-de4b-4f54-9ed6-6ef0555e8a61_rwc_0x58x3230x2422x1920.png?h=6af0bd95",
+    "alt": "",
+    "loaded": true,
+    "vw": 635,
+    "vh": 477
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/36610819-7c05-4b3d-a2fa-b302644496b8_rwc_0x58x3230x2422x1920.png?h=8be8b64f",
+    "alt": "",
+    "loaded": true,
+    "vw": 635,
+    "vh": 477
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/d565b8fb-ca77-445d-b499-c0defddbdbbc_rwc_0x58x3230x2422x1920.png?h=004dbc0c",
+    "alt": "",
+    "loaded": true,
+    "vw": 635,
+    "vh": 477
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/250513af-bcbb-4512-8583-652667e5e532_rwc_0x58x3230x2422x1920.png?h=13831e8e",
+    "alt": "",
+    "loaded": true,
+    "vw": 635,
+    "vh": 477
+   }
+  ],
+  "imageCount": 8,
+  "loadedImages": 8,
+  "headings": [],
+  "navTexts": [
+   "Work",
+   "About Me",
+   "SK"
+  ],
+  "bodyTextLength": 400,
+  "sections": 1,
+  "buttonTexts": [],
+  "customCursorDeclared": false,
+  "stickyNav": {
+   "navFound": true,
+   "position": "fixed",
+   "staysVisibleAfterScroll": true
+  },
+  "hoverTests": [
+   {
+    "transform": "none",
+    "opacity": "1",
+    "filter": "none",
+    "boxShadow": "none",
+    "after": {
+     "transform": "none",
+     "opacity": "1",
+     "filter": "none",
+     "boxShadow": "none"
+    },
+    "changed": false
+   },
+   {
+    "transform": "none",
+    "opacity": "1",
+    "filter": "none",
+    "boxShadow": "none",
+    "after": {
+     "transform": "none",
+     "opacity": "1",
+     "filter": "none",
+     "boxShadow": "none"
+    },
+    "changed": false
+   },
+   {
+    "transform": "none",
+    "opacity": "1",
+    "filter": "none",
+    "boxShadow": "none",
+    "after": {
+     "transform": "none",
+     "opacity": "1",
+     "filter": "none",
+     "boxShadow": "none"
+    },
+    "changed": false
+   },
+   {
+    "transform": "none",
+    "opacity": "1",
+    "filter": "none",
+    "boxShadow": "none",
+    "after": {
+     "transform": "none",
+     "opacity": "1",
+     "filter": "none",
+     "boxShadow": "none"
+    },
+    "changed": false
+   },
+   {
+    "transform": "none",
+    "opacity": "1",
+    "filter": "none",
+    "boxShadow": "none",
+    "after": {
+     "transform": "none",
+     "opacity": "1",
+     "filter": "none",
+     "boxShadow": "none"
+    },
+    "changed": false
+   },
+   {
+    "transform": "none",
+    "opacity": "1",
+    "filter": "none",
+    "boxShadow": "none",
+    "after": {
+     "transform": "none",
+     "opacity": "1",
+     "filter": "none",
+     "boxShadow": "none"
+    },
+    "changed": false
+   }
+  ],
+  "consoleErrors": [
+   "REQFAIL https://www.google-analytics.com/g/collect?v=2&tid=G-XX9RKJ7ZGJ&gtm=45je68j0v9171431943za200zd917143",
+   "REQFAIL https://www.google-analytics.com/g/collect?v=2&tid=G-XX9RKJ7ZGJ&gtm=45je68j0v9171431943za200zd917143"
+  ]
+ },
+ "proj-nutanix": {
+  "finalUrl": "https://sarikak.com/global-variables-nutanix-cloud-manager",
+  "title": "Sarika Kandasamy - Global Variables: Nutanix Cloud Manager",
+  "lang": "en-US",
+  "description": "Nutanix is a cloud computing company that provides software for data centres and hybrid multi-cloud environments. It offers a single platform to run data and apps across multiple clouds, simplifying operations and complexity.",
+  "scrollHeight": 9451,
+  "innerW": 1440,
+  "innerH": 1000,
+  "linkCount": 20,
+  "links": [
+   {
+    "text": "Work",
+    "href": "https://sarikak.com/work"
+   },
+   {
+    "text": "About Me",
+    "href": "https://sarikak.com/about"
+   },
+   {
+    "text": "",
+    "href": "https://www.behance.net/Sarika_K"
+   },
+   {
+    "text": "",
+    "href": "https://www.linkedin.com/in/sarikak/"
+   },
+   {
+    "text": "",
+    "href": "https://medium.com/@sarikak1096"
+   },
+   {
+    "text": "Work",
+    "href": "https://sarikak.com/work"
+   },
+   {
+    "text": "About Me",
+    "href": "https://sarikak.com/about"
+   },
+   {
+    "text": "SK",
+    "href": "https://sarikak.com/work"
+   },
+   {
+    "text": "",
+    "href": "https://www.behance.net/Sarika_K"
+   },
+   {
+    "text": "",
+    "href": "https://www.linkedin.com/in/sarikak/"
+   },
+   {
+    "text": "",
+    "href": "https://medium.com/@sarikak1096"
+   },
+   {
+    "text": "Introducing Multimodality in YouTube Music 2023",
+    "href": "https://sarikak.com/youtube-music-redesign"
+   },
+   {
+    "text": "SoNav: Build Deeper Connections with AR 2024",
+    "href": "https://sarikak.com/sonav-build-deeper-connections"
+   },
+   {
+    "text": "Passenger Experience in Fully Autonomous Vehicles 2023",
+    "href": "https://sarikak.com/passenger-experience-in-autonomous-vehicle"
+   },
+   {
+    "text": "Meta VR: Creating An Inclusive Workplace for Autists 2023",
+    "href": "https://sarikak.com/inclusivity-a-vr-experience"
+   },
+   {
+    "text": "Predis.ai: Expanding Small Businesses with AI 2023",
+    "href": "https://sarikak.com/ai-business-assistant"
+   },
+   {
+    "text": "NCM: Elevating User Experience with AI 2024",
+    "href": "https://sarikak.com/nutanix-elevating-user-experience-with-ai"
+   },
+   {
+    "text": "Aavartan: Digital Literacy for India 2024",
+    "href": "https://sarikak.com/aavartan-bridging-gaps-building-futures"
+   },
+   {
+    "text": "↑Back to Top",
+    "href": "https://sarikak.com/global-variables-nutanix-cloud-manager#"
+   },
+   {
+    "text": "",
+    "href": "https://sarikak.com/global-variables-nutanix-cloud-manager#"
+   }
+  ],
+  "videos": [],
+  "iframes": [],
+  "canvases": [],
+  "bgImageNodes": 1,
+  "images": [
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/adb0204a-453c-44c0-82f5-16db77bd4c94_rw_1920.png?h=e70d6e511abb55521115daf3",
+    "alt": "",
+    "loaded": true,
+    "vw": 1200,
+    "vh": 731
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/935183f8-3eb6-4d56-a851-75facd228574_rw_1920.png?h=fff113746d1d6048fcbd2f51",
+    "alt": "",
+    "loaded": true,
+    "vw": 1200,
+    "vh": 1426
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/6486e057-35c7-4cc8-9128-ab7dac9b05df_rw_1920.png?h=fbfd429ad1243a957cd6992c",
+    "alt": "",
+    "loaded": true,
+    "vw": 1200,
+    "vh": 500
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/9a6e635e-6a8f-4d3e-807b-dadc015c9229_rw_1920.png?h=e79fb024cd953f162dca840c",
+    "alt": "",
+    "loaded": true,
+    "vw": 1200,
+    "vh": 819
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/cdaf36d0-1f55-4f20-ba06-5c85fa3abd4b_rw_1920.png?h=18055c52b3781d4ab105200f",
+    "alt": "",
+    "loaded": true,
+    "vw": 1200,
+    "vh": 1460
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/8ecb112d-9280-458e-8f52-6ce49a66407a_rw_1920.png?h=889a8cbfb917b31f4d03df24",
+    "alt": "",
+    "loaded": true,
+    "vw": 1200,
+    "vh": 2919
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/319f2270-2bb7-4d35-9183-24e9b3c6c413_rw_1920.png?h=8f26a1f524ae98de43395b4f",
+    "alt": "",
+    "loaded": true,
+    "vw": 1200,
+    "vh": 375
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/36610819-7c05-4b3d-a2fa-b302644496b8_rwc_0x58x3230x2422x1920.png?h=8be8b64f",
+    "alt": "",
+    "loaded": true,
+    "vw": 299,
+    "vh": 225
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/8a44103c-de4b-4f54-9ed6-6ef0555e8a61_rwc_0x58x3230x2422x1920.png?h=6af0bd95",
+    "alt": "",
+    "loaded": true,
+    "vw": 299,
+    "vh": 225
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/250513af-bcbb-4512-8583-652667e5e532_rwc_0x58x3230x2422x1920.png?h=13831e8e",
+    "alt": "",
+    "loaded": true,
+    "vw": 299,
+    "vh": 225
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/d565b8fb-ca77-445d-b499-c0defddbdbbc_rwc_0x58x3230x2422x1920.png?h=004dbc0c",
+    "alt": "",
+    "loaded": true,
+    "vw": 299,
+    "vh": 225
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/e70447d5-fe0d-46c1-9466-68e745c88bef_rwc_0x58x3230x2422x1920.png?h=e1547e54",
+    "alt": "",
+    "loaded": true,
+    "vw": 0,
+    "vh": 0
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/8f258d69-f9e8-46de-b453-b6cf0e439de8_carw_4x3x1920.png?h=399758c7c6515a73d4",
+    "alt": "",
+    "loaded": true,
+    "vw": 0,
+    "vh": 0
+   },
+   {
+    "src": "https://cdn.myportfolio.com/536f91c4-75b0-454d-ae77-a63ec404cd93/998fb797-21bc-4b23-bb48-e9ee2c1889c0_rwc_0x58x3230x2422x1920.png?h=93d6738d",
+    "alt": "",
+    "loaded": true,
+    "vw": 0,
+    "vh": 0
+   }
+  ],
+  "imageCount": 14,
+  "loadedImages": 14,
+  "headings": [
+   {
+    "level": "h1",
+    "text": "Global Variables: Nutanix Cloud Manager"
+   },
+   {
+    "level": "h3",
+    "text": "You may also like"
+   }
+  ],
+  "navTexts": [
+   "Work",
+   "About Me",
+   "SK"
+  ],
+  "bodyTextLength": 543,
+  "sections": 2,
+  "buttonTexts": [],
+  "customCursorDeclared": false,
+  "stickyNav": {
+   "navFound": true,
+   "position": "fixed",
+   "staysVisibleAfterScroll": true
+  },
+  "consoleErrors": [
+   "REQFAIL https://www.google-analytics.com/g/collect?v=2&tid=G-XX9RKJ7ZGJ&gtm=45je68j0v9171431943za200zd917143"
+  ]
+ }
+}
