@@ -4,14 +4,6 @@ A Playwright-driven capture pipeline and comparative analysis of eight shortlist
 NID interaction-design portfolios, plus **Portfolio Observatory** — a React data
 visualization app built on top of the captured dataset.
 
-This repo is Phase 1 of a two-part effort:
-
-1. **NID Portfolio Study** (this repo) — capture real student portfolios, analyze
-   patterns, and present findings through an explorable observatory app.
-2. **Amity WorkGraph** (`amity-workgraph/`) — the follow-on product: a structured
-   student talent database and opportunity graph for placements, internships,
-   exhibitions, guest lectures, and more.
-
 ## Repository layout
 
 | Path | Purpose |
@@ -22,7 +14,6 @@ This repo is Phase 1 of a two-part effort:
 | `portoole-data.json` | Curated raw dataset consumed by the Observatory generator |
 | `screenshots/` | Desktop (1440x1000) and mobile (390x844) screenshots per route |
 | `portfolio-observatory/` | React 19 + Vite + D3 exploration app |
-| `amity-workgraph/` | Product plan for the next-phase talent-graph platform |
 
 ## Capture pipeline
 
